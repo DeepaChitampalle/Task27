@@ -1,0 +1,44 @@
+*Health endpoint checks application availability
+The Health endpoint (/actuator/health) shows the current status of the application.
+It tells whether the application is:
+UP → working properly
+DOWN → not working
+OUT_OF_SERVICE / UNKNOWN → limited or unclear status
+
+Health Endpoint Behavior:-
+The health endpoint checks internal components such as:
+Database connection
+Disk space
+Custom health checks
+External services (if configured)
+
+*Metrics endpoint provides performance data
+The Metrics endpoint (/actuator/metrics) provides numerical data about application performance and behavior.
+It is mainly used for:
+Performance monitoring
+Capacity planning
+Troubleshooting
+
+Metrics Endpoint Usage:-
+Metrics include:
+JVM memory usage
+CPU usage
+Garbage collection
+HTTP request count and time
+Thread count
+
+*Info endpoint shows custom application information
+The Info endpoint (/actuator/info) displays custom application information.
+It is used to expose:
+Application name
+Version
+Description
+Build details
+Environment-related info
+
+Info Endpoint Customization:-
+The info endpoint can be customized using:
+application.properties
+application.yml
+Build configuration.
+

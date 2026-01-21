@@ -1,0 +1,13 @@
+*Spring Boot Actuator
+
+    What is Actuator?
+        Provides production-ready endpoints
+        Used for monitoring & management
+
+    Common Actuator Endpoints
+    | Endpoint | Purpose             |
+    | -------- | ------------------- |
+    | /health  | App health          |
+    | /metrics | Performance metrics |
+    | /info    | App information     |
+    | /env     | Environment         |
